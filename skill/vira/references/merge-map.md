@@ -6,7 +6,7 @@
 
 | بخش در اسکیل یکپارچه | منبع | وضعیت |
 |---|---|---|
-| هسته‌ی ویرایش نوشتاری: سه عمق، گذرهای ۱ تا ۴، حکم‌های ۱ تا ۹، `lint.py` | ویرا ۰٫۲ (برگرفته از فاطمه از نو) | همان |
+| هسته‌ی ویرایش نوشتاری: سه عمق، گذرهای ۱ تا ۴، حکم‌های ۱ تا ۹، `lint.py` | ویرا ۰٫۲ (برگرفته از برند مادر) | همان |
 | گذر ۵ پرداخت، `texture.py`، `depth-and-voice.md` | ویرا ۰٫۲ | همان |
 | `modules/translate/` | `persian-translator-pro` | بی‌تغییر؛ `WORKFLOW.md` همان `SKILL.md` اوست، با یک یادداشت مسیر در بالا |
 | `modules/dialogue/vira-engine.md` | `hakim-dastan-human` ‹ `references/farsi-language/` | بی‌تغییر |
